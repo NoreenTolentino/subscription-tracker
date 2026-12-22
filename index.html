@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Subscription Tracker</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="mark" aria-hidden="true"></span>Subscription Tracker</a>
+    <button id="newBtn" class="btn primary" type="button"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Add<span class="long">&nbsp;subscription</span></button>
+  </header>
+
+  <main>
+    <section id="summary" class="summary"></section>
+    <section id="reminders" class="reminders" hidden></section>
+    <section class="list-section">
+      <div class="list-head">
+        <h2>Subscriptions <small id="count"></small></h2>
+        <div id="sorts" class="segmented" role="group" aria-label="Sort by"></div>
+      </div>
+      <ul id="list" class="subs"></ul>
+    </section>
+  </main>
+
+  <dialog id="dialog"></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <script src="js/store.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
