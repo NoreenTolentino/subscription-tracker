@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+  
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,6 +10,7 @@
   <title>Subscription Tracker</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
+  
 <body>
   <noscript><p class="fatal">This app needs JavaScript. Open index.html in a real browser, for example with Live Server, and not in the simple preview.</p></noscript>
   <header class="topbar">
@@ -38,6 +40,7 @@
       const problem = file ? `${file} could not be loaded` : `${e.message} (${(e.filename || '').split('/').pop()}, line ${e.lineno})`;
       document.body.insertAdjacentHTML('afterbegin', `<p class="fatal">Something went wrong: ${problem}. Make sure all files of this project are in place and not mixed with files of another project.</p>`);
     }, true);
+    
   </script>
   <script src="js/store.js"></script>
   <script src="js/render.js"></script>
