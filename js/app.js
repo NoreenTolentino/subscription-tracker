@@ -34,6 +34,7 @@ function subscriptionForm(id) {
           s?.cycle,
         )}</select>`,
       )}
+      
     </div>
     ${field('Next billing date', `<input name="date" type="date" value="${s?.date || ''}" required>`)}
     ${field('Remind me', `<select name="remind">${options(REMINDERS, s?.remind ?? 3)}</select>`)}
