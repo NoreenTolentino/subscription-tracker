@@ -2,7 +2,7 @@
 
 Keep track of everything you pay for every month and every year, and never be surprised by a renewal. Built with HTML, CSS, and JavaScript.
 
-**Live Site:**
+**Live Site:**  https://noreentolentino.github.io/subscription-tracker/
 
 ## Features
 
