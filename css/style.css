@@ -1,6 +1,8 @@
 :root { --bg: #f6f4ef; --surface: #fff; --ink: #14130f; --muted: #6f6b61; --line: #e6e2d8; --warn: #a15c07; --warn-bg: #fdecc8; --bad: #b3261e; --bad-bg: #fbdcd8; --chip: #efece4; --avatar-bg: 90%; --avatar-ink: 30%; --ease: cubic-bezier(0.2, 0.8, 0.2, 1); }
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 [hidden] { display: none !important; }
+.fatal { margin: 0; padding: 14px 20px; background: var(--bad-bg); color: var(--bad); font-weight: 600; }
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 html, body { overflow-x: clip; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; font-variant-numeric: tabular-nums; }
 h1, h2 { margin: 0; line-height: 1.25; letter-spacing: -0.02em; }
@@ -90,11 +92,4 @@ dialog::backdrop { background: rgb(20 19 15 / 50%); }
   .toast { right: 12px; left: 12px; max-width: none; justify-content: space-between; }
 }
 @media (max-width: 560px) { .long { display: none; } .btn { white-space: nowrap; } }
-@media (prefers-color-scheme: dark) {
-  :root { --bg: #0e0d0a; --surface: #181711; --ink: #f4f1e8; --muted: #9a9587; --line: #2a2820; --chip: #23211a; --warn: #f3b63f; --warn-bg: #3a2c0c; --bad: #ff8a80; --bad-bg: #4a1d19; --avatar-bg: 22%; --avatar-ink: 78%; }
-  .summary { background: #1f1e17; }
-  .reminders { color: #f3dca5; }
-  .btn.primary { color: #14130f; }
-  .toast button { color: #b7791f; }
-}
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
